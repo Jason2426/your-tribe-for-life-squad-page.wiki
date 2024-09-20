@@ -4,4 +4,11 @@ Het maken van afspraken hadden we serieuzer moeten aanpakken, bijvoorbeeld afspr
 
 We vinden ook dat we veel sneller en meer hadden kunnen bouwen als iedereen wat meer druk had voor de issues die zij toegewezen kregen dit zouden we bijvoorbeeld de volgende keer kunnen indelen met een soort van deadline. 
 
+- Afspraken maken binnen het team serieuzen nemen
+- Deadlines, meer druk op het afmaken van issues
+- Kritischer kijken naar elkaars werk bijvoorbeeld elkaars pull requests. 
+
+# Hoe ver zijn we gekomen
+
+
  
