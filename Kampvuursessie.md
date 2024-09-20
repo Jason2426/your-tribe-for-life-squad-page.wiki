@@ -10,5 +10,7 @@ We vinden ook dat we veel sneller en meer hadden kunnen bouwen als iedereen wat 
 
 # Hoe ver zijn we gekomen
 
+We hebben het design kunnen realiseren wat we hadden ontworpen met ook nog wat extra animaties. Maar helaas is het ons niet gelukt om de toegankelijkheid en performance te optimaliseren. Dit komt doordat we maar een keer onze website getest hebben, als we hier inderdaad duidelijkere afspraken over hadden gemaakt dan was dit waarschijnlijk al veel beter. 
+
 
  
